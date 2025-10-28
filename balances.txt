@@ -1,0 +1,7 @@
+orkun,500.0
+selo,1000.0
+a,1000.0
+ahmet,1000.0
+yaren,1800.0
+w,1000.0
+Yaren Demirtaş,1000.0
